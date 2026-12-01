@@ -1,0 +1,44 @@
+# ChitChat Flip Book Non-Commercial Open Source License
+
+Copyright (c) 2026 Navneet Kumar Gupta
+
+## 1. Permission
+
+Permission is granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the “Software”), to use, copy, study, modify, and distribute the Software, subject to the conditions below.
+
+## 2. Strict non-commercial restriction
+
+**Commercial use is strictly prohibited without prior written permission from the copyright holder.**
+
+The Software may not be used, in whole or in part, for:
+
+- a paid product, paid service, or revenue-generating website;
+- commercial, business, agency, or client work;
+- advertising, marketing, sponsorship, promotion, or monetised content;
+- internal operations of a commercial organisation; or
+- any other purpose intended to generate money or commercial advantage.
+
+If you want to use the Software for a paid or commercial purpose, you must obtain separate written permission from the copyright holder before doing so.
+
+## 3. Open-source requirement
+
+Any permitted copy, modification, fork, or derivative work must:
+
+1. remain freely available as open-source software;
+2. include this license and the original copyright notice;
+3. provide attribution to the original project and repository; and
+4. preserve this same non-commercial restriction in the derivative work.
+
+You may not relicense a derivative work under terms that permit commercial use or remove these requirements.
+
+## 4. Content and third-party materials
+
+This license covers the original code and documentation in this repository only. Images, audio, fonts, libraries, trademarks, and other third-party materials may have separate licenses and are not automatically covered by this license. You are responsible for verifying that you have permission to use and redistribute them.
+
+## 5. No warranty
+
+THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE SOFTWARE OR ITS USE.
+
+## 6. No security or content-protection promise
+
+This license does not grant any promise that the Software is secure, private, compliant, accessible, or suitable for production use. The Software is a public, client-side demonstration and must not be used to protect confidential information.
